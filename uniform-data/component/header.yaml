@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=https://uniform.app/schemas/json-schema/component-definition/v1.json
+$schema: https://uniform.app/schemas/json-schema/component-definition/v1.json
+id: header
+name: Header
+icon: menu
+parameters:
+  - id: homeLabel
+    name: Home link label
+    type: text
+    helpText: Localizable · Localized
+    typeConfig:
+      required: false
+    localizable: true
+  - id: showLanguageSwitcher
+    name: Show language switcher
+    type: checkbox
+    helpText: Not localizable
+    typeConfig: {}
+categoryId: d1bd1d29-c158-4958-b861-369cdc844654
+useTeamPermissions: true
+slots: []
+titleParameter: homeLabel
+canBeComposition: false
+created: '2026-12-02T14:23:16.22746+00:00'
+updated: '2026-12-02T14:23:16.22746+00:00'

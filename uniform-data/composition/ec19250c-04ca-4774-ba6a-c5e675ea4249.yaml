@@ -1,0 +1,39 @@
+composition:
+  _name: Hello
+  _id: ec19250c-04ca-4774-ba6a-c5e675ea4249
+  _slug: hello
+  type: page
+  slots:
+    header:
+      - _id: ecf853b3-e045-4b14-ab65-474aabad2cc9
+        type: header
+        _pattern: b945c1f4-f6f7-4f1e-aaf3-c3746be77228
+    content:
+      - _id: cbd2cf27-0506-42af-bc2d-6a3304cd704b
+        type: hero
+        parameters:
+          eyebrow:
+            type: text
+            value: Shared eyebrow (not localized)
+          title:
+            type: text
+            locales:
+              de: Hallo Welt
+              nl: Hallo Wereld
+              en: Hello World
+          description:
+            type: text
+            locales:
+              de: Dies ist die deutsche Beschreibung.
+              nl: Dit is de Nederlandse beschrijving.
+              en: This is the English description.
+          tagline:
+            type: text
+            value: Same tagline in every locale (localizable, not localized)
+  _locales:
+    - en
+    - de
+    - nl
+created: '2024-08-10T00:40:03.737544+00:00'
+modified: '2024-08-10T00:40:46.437254+00:00'
+pattern: false

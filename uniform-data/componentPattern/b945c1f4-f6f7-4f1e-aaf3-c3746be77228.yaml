@@ -1,0 +1,23 @@
+composition:
+  _name: Site Header
+  _id: b945c1f4-f6f7-4f1e-aaf3-c3746be77228
+  type: header
+  parameters:
+    homeLabel:
+      type: text
+      locales:
+        en: Home
+        de: Startseite
+        nl: Home
+    showLanguageSwitcher:
+      type: checkbox
+      value: true
+  _overridability:
+    parameters:
+      homeLabel: 'yes'
+    hideLockedParameters: false
+  _locales:
+    - en
+    - de
+    - nl
+pattern: true
